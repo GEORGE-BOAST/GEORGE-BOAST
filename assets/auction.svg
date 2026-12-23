@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Room auctions">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="0.6" stop-color="#0b1626"/><stop offset="1" stop-color="#0a2230"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.6" stop-color="#34d399"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#7dd3fc" stroke-opacity="0.06"/></pattern>
+    <clipPath id="card"><rect width="1200" height="210" rx="16"/></clipPath>
+    <style>
+      .tag { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2.5px; fill: #34d399; }
+      .ttl { font: 800 42px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -1px; }
+      .txt { font: 400 23px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9fb3c8; }
+      .lbl { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .bar{transform-box:fill-box;transform-origin:bottom;animation:gr 6s cubic-bezier(.3,.8,.3,1) infinite}@keyframes gr{0%{transform:scaleY(.08)}18%,88%{transform:scaleY(1)}100%{transform:scaleY(.08)}}
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="210" fill="url(#bg)"/><rect width="1200" height="210" fill="url(#grid)"/>
+    <text class="tag" x="48" y="52">MECHANISM DESIGN · SCOPING</text>
+    <text class="ttl" x="46" y="103">Room auctions</text>
+    <text class="txt" x="48" y="143">One chalet, a group of friends, and rooms that are not equal.</text>
+    <text class="txt" x="48" y="175">Designing an auction that splits them without an argument.</text>
+    <rect class="bar" style="animation-delay:0.00s" x="880" y="26" width="38" height="150" rx="5" fill="#fbbf24" fill-opacity="0.85"/><text class="lbl" x="899" y="198" text-anchor="middle" fill="#5b7088">A</text><rect class="bar" style="animation-delay:0.18s" x="936" y="64" width="38" height="112" rx="5" fill="#34d399" fill-opacity="0.85"/><text class="lbl" x="955" y="198" text-anchor="middle" fill="#5b7088">B</text><rect class="bar" style="animation-delay:0.36s" x="992" y="92" width="38" height="84" rx="5" fill="#34d399" fill-opacity="0.85"/><text class="lbl" x="1011" y="198" text-anchor="middle" fill="#5b7088">C</text><rect class="bar" style="animation-delay:0.54s" x="1048" y="118" width="38" height="58" rx="5" fill="#22d3ee" fill-opacity="0.85"/><text class="lbl" x="1067" y="198" text-anchor="middle" fill="#5b7088">D</text><rect class="bar" style="animation-delay:0.72s" x="1104" y="142" width="38" height="34" rx="5" fill="#22d3ee" fill-opacity="0.85"/><text class="lbl" x="1123" y="198" text-anchor="middle" fill="#5b7088">E</text><path d="M868 176.5H1166" stroke="#5b7088" stroke-opacity="0.6"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" fill="none" stroke="#7dd3fc" stroke-opacity="0.16"/>
+</svg>
