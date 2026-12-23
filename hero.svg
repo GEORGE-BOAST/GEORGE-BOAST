@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="George Boast">
+  <defs>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <clipPath id="card"><rect width="1200" height="380" rx="20"/></clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08080c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#08080c" stop-opacity="0.75"/>
+    </linearGradient>
+    <style>
+      .name { font: 800 104px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #ffffff; letter-spacing: -4px; }
+      .a { animation: a 16s ease-in-out infinite alternate; }
+      .b { animation: b 20s ease-in-out infinite alternate; }
+      .c { animation: c 24s ease-in-out infinite alternate; }
+      @keyframes a { to { transform: translate(180px, 60px); } }
+      @keyframes b { to { transform: translate(-220px, -40px); } }
+      @keyframes c { to { transform: translate(120px, -90px); } }
+      @media (prefers-reduced-motion: reduce) { .a, .b, .c { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="#08080c"/>
+    <g filter="url(#blur)">
+      <circle class="a" cx="220" cy="80" r="190" fill="#4338ca" fill-opacity="0.85"/>
+      <circle class="b" cx="980" cy="120" r="210" fill="#0d9488" fill-opacity="0.75"/>
+      <circle class="c" cx="620" cy="400" r="170" fill="#e11d48" fill-opacity="0.45"/>
+    </g>
+    <rect width="1200" height="380" fill="url(#shade)"/>
+    <text class="name" x="64" y="306">George Boast</text>
+  </g>
+</svg>
