@@ -17,7 +17,7 @@ Gas and LNG balances · demand models · pricing and risk tooling · the data pi
 ![FastAPI](https://img.shields.io/badge/FastAPI-0b1626?style=for-the-badge&logo=fastapi&logoColor=34d399)
 ![Next.js](https://img.shields.io/badge/Next.js-0b1626?style=for-the-badge&logo=nextdotjs&logoColor=34d399)
 ![Supabase](https://img.shields.io/badge/Supabase-0b1626?style=for-the-badge&logo=supabase&logoColor=fbbf24)
-![CatBoost](https://img.shields.io/badge/CatBoost-0b1626?style=for-the-badge&logo=catboost&logoColor=fbbf24)
+![pandas](https://img.shields.io/badge/pandas-0b1626?style=for-the-badge&logo=pandas&logoColor=fbbf24)
 ![Jupyter](https://img.shields.io/badge/Jupyter-0b1626?style=for-the-badge&logo=jupyter&logoColor=fbbf24)
 
 </div>
