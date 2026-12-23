@@ -1,3 +1,5 @@
+<img src="./banner.svg" alt="George Boast" width="100%" />
+
 ### Hi, I'm George.
 
 I'm 24 and I live in Dubai, where I trade commodities at a multi-strategy hedge fund.
