@@ -51,7 +51,7 @@ Consumer web apps on Next.js and Supabase, shipped end to end.
 </table>
 
 ```text
-focus     gas & LNG fundamentals, demand forecasting, curve and spread analytics
+focus     gas & LNG fundamentals, demand forecasting, spreads
 approach  model it, test it against the market, automate what survives
 based     Dubai
 ```
