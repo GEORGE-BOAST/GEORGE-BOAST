@@ -61,10 +61,9 @@
     <circle class="dot" cx="1124" cy="84" r="6" fill="#fbbf24" stroke="#070b14" stroke-width="2.5"/>
 
     <!-- text -->
-    <text class="mono rise d1" x="64" y="92" fill="#34d399">DUBAI</text>
-    <text class="name rise d2" x="60" y="170">George Boast</text>
-    <text class="role rise d3" x="64" y="212">Quantitative Commodity Trader</text>
-    <text class="mono tag rise d3" x="64" y="284">SOLVERS  /  AUCTIONS  /  FORECASTS</text>
+    <text class="mono rise d1" x="64" y="118" fill="#34d399">DUBAI</text>
+    <text class="name rise d2" x="60" y="196">George Boast</text>
+    <text class="role rise d3" x="64" y="240">Quantitative Commodity Trader</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#7dd3fc" stroke-opacity="0.18"/>
 </svg>
