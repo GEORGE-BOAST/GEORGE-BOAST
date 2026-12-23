@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Palace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="0.6" stop-color="#0b1626"/><stop offset="1" stop-color="#0a2230"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.6" stop-color="#34d399"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#7dd3fc" stroke-opacity="0.06"/></pattern>
+    <clipPath id="card"><rect width="1200" height="210" rx="16"/></clipPath>
+    <style>
+      .tag { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2.5px; fill: #22d3ee; }
+      .ttl { font: 800 42px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -1px; }
+      .txt { font: 400 23px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9fb3c8; }
+      .lbl { font: 700 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .f1{animation:fl 4s ease-in-out infinite}.f2{animation:fl 4s ease-in-out 1.2s infinite}@keyframes fl{0%,100%{translate:0 0}50%{translate:0 -7px}}
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="210" fill="url(#bg)"/><rect width="1200" height="210" fill="url(#grid)"/>
+    <text class="tag" x="48" y="52">CARD GAME · SOLVER IN PROGRESS</text>
+    <text class="ttl" x="46" y="103">Palace</text>
+    <text class="txt" x="48" y="143">Also called Shithead. I play it far too much, so I'm building</text>
+    <text class="txt" x="48" y="175">a solver and trainer to find out what optimal really looks like.</text>
+    <g transform="translate(905 118) rotate(-16)" class="">
+      <rect x="-46" y="-66" width="92" height="132" rx="10" fill="#0d1b2e" stroke="#5b7088" stroke-width="2"/>
+      <text x="-34" y="-36" style="font:800 24px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#5b7088">7</text>
+      <text x="0" y="22" text-anchor="middle" style="font:400 50px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#5b7088" fill-opacity="0.9">♣</text>
+    </g>
+    <g transform="translate(975 106) rotate(-5)" class="f1">
+      <rect x="-46" y="-66" width="92" height="132" rx="10" fill="#0d1b2e" stroke="#22d3ee" stroke-width="2"/>
+      <text x="-34" y="-36" style="font:800 24px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#22d3ee">2</text>
+      <text x="0" y="22" text-anchor="middle" style="font:400 50px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#22d3ee" fill-opacity="0.9">♦</text>
+    </g>
+    <g transform="translate(1048 106) rotate(6)" class="f2">
+      <rect x="-46" y="-66" width="92" height="132" rx="10" fill="#0d1b2e" stroke="#fbbf24" stroke-width="2"/>
+      <text x="-34" y="-36" style="font:800 24px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#fbbf24">10</text>
+      <text x="0" y="22" text-anchor="middle" style="font:400 50px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#fbbf24" fill-opacity="0.9">♠</text>
+    </g>
+    <g transform="translate(1118 120) rotate(17)" class="">
+      <rect x="-46" y="-66" width="92" height="132" rx="10" fill="#0d1b2e" stroke="#34d399" stroke-width="2"/>
+      <text x="-34" y="-36" style="font:800 24px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#34d399">A</text>
+      <text x="0" y="22" text-anchor="middle" style="font:400 50px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif" fill="#34d399" fill-opacity="0.9">♥</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" fill="none" stroke="#7dd3fc" stroke-opacity="0.16"/>
+</svg>
