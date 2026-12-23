@@ -1,3 +1,5 @@
-I'm George, 24. I live in Dubai and trade commodities at a multi-strategy hedge fund.
+My name is George Boast. I'm 24 and I live in Dubai, where I trade commodities at a multi-strategy hedge fund.
 
-Away from the desk I play a lot of cards, and I'm usually building something. Some of it ends up open source, most of it doesn't.
+I like markets, probability and game theory, and I usually have a side project or two on the go. Some of it ends up here as open source, most of it stays private.
+
+Outside of work I play a lot of cards, mostly Palace and poker.
