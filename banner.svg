@@ -64,7 +64,7 @@
     <text class="mono rise d1" x="64" y="92" fill="#34d399">DUBAI</text>
     <text class="name rise d2" x="60" y="170">George Boast</text>
     <text class="role rise d3" x="64" y="212">Quantitative Commodity Trader</text>
-    <text class="mono tag rise d3" x="64" y="284">TIME SERIES  /  WEATHER  /  POKER SOLVERS</text>
+    <text class="mono tag rise d3" x="64" y="284">SOLVERS  /  AUCTIONS  /  FORECASTS</text>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#7dd3fc" stroke-opacity="0.18"/>
 </svg>
