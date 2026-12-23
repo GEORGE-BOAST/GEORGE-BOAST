@@ -1,5 +1,5 @@
-<img src="./banner.svg" alt="George Boast — Quantitative Commodity Trader, Dubai" width="100%" />
+<img src="./hero.svg" alt="George Boast" width="100%" />
 
-I trade commodities for a living. The rest of the time I'm usually at a card table, or trying to work out why I lost at one.
+I'm George. I live in Dubai and trade commodities at a multi-strategy hedge fund.
 
-<img src="./about.svg" alt="Plays Palace, far too much, and poker. Into game theory, odds, anything with a right answer. Also forecasts, weather, arguing about error bars. Builds ideas and small apps, usually several at once." width="100%" />
+Away from the desk I play a lot of cards, and I'm usually building something. Some of it ends up open source, most of it doesn't.
